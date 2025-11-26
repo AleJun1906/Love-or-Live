@@ -1,0 +1,176 @@
+/* Paleta y Fuentes */
+:root {
+    --color-dark-brown: #4e352c;
+    --color-deep-brown: #3b2820;
+    --color-cream: #ffe8d6;
+    --color-green: #41590d;
+    --color-dark-green: #6b705c ;
+    --color-light-green: #a5a58d 
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    color: var(--color-cream);
+    background-color:#ffead9;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+}
+
+/* === Custom Navbar === */
+.custom-navbar {
+    background-color:#42210b;
+    z-index: 1000; 
+    position: sticky; 
+    top: 0;
+}
+
+.custom-navbar .nav-link,
+.custom-navbar .navbar-brand {
+    color: var(--color-cream) !important;
+    transition: color 0.3s;
+}
+
+.custom-navbar .nav-link:hover,
+.custom-navbar .dropdown-item:hover {
+    color: var(--color-green) !important;
+}
+
+.custom-navbar .navbar-toggler {
+    border-color: var(--color-cream);
+}
+
+.custom-navbar .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28224, 215, 208, 1%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+/* === General Section Titles === */
+.title-green {
+    font-size: 2.5rem;
+    color: var(--color-green);
+    padding-left: 15px;
+    font-weight: 700;
+    border-left: 20px solid var(--color-green);
+}
+
+.papelrasgado{
+    z-index: 1000;
+    position: relative;
+    margin-top: -10px;
+    flex-grow: 1 1;
+    overflow: hidden;
+}
+
+/* === Cuerpo === */
+.section-title {
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    color:  var(--color-green);
+    
+    /* Propiedades para el centrado de las líneas */
+    display: flex; /* Permite usar Flexbox para alinear el texto y las líneas */
+    align-items: center; /* Centra verticalmente el texto con respecto a las líneas */
+    text-align: center; /* Asegura que el texto en sí esté centrado si hay saltos de línea */
+    justify-content: center; /* Centra el contenido (texto + líneas) horizontalmente */
+    
+    position: relative; /* Necesario para posicionar los pseudo-elementos */
+    margin-bottom: 50px; /* Mantener el margen inferior */
+    padding: 0 20px; /* Añadir un padding para que las líneas no toquen el texto */
+    font-size: 3rem; /* Tamaño de fuente original */
+}
+.section-title::before {
+    content: ''; /* Obligatorio para pseudo-elementos */
+    flex-grow: 1; /* Permite que la línea ocupe todo el espacio disponible a la izquierda */
+    height: 30px; /* Grosor de la línea */
+    background-color: var(--color-green); /* Color de la línea */
+    margin-right: 30px; /* Espacio entre la línea y el texto */
+}
+
+/* Pseudo-elemento para la línea derecha */
+.section-title::after {
+    content: ''; /* Obligatorio para pseudo-elementos */
+    flex-grow: 1; /* Permite que la línea ocupe todo el espacio disponible a la derecha */
+    height: 30px; /* Grosor de la línea */
+    background-color: var(--color-green); /* Color de la línea */
+    margin-left: 30px; /* Espacio entre la línea y el texto */
+}
+
+.Amsterdam{
+    margin-left: 80px;
+}
+
+.Londres{
+    margin-left: 100px;
+}
+
+.Paris{
+    margin-left: 110px;
+}
+
+.Roma{
+    margin-left: 120px;
+}
+
+.button-container {
+    padding: 20px;
+    text-align: center;
+}
+
+h4, h2{
+    color: black;
+}
+
+.estampas{
+    margin-bottom: 80px;
+}
+
+.reading-button {
+    /* 1. Forma y Color */
+    background-color: var(--color-green); /* Color verde/marrón similar al de la imagen */
+    color: white; /* Color del texto */
+    border: none;
+    padding: 10px 50px; /* Espacio interno grande */
+    border-radius: 50px; /* Esquinas muy redondeadas */
+    
+    /* 2. Estilos del Texto */
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none; /* Elimina el subrayado de los enlaces */
+    
+    /* 3. Comportamiento */
+    display: inline-block; /* Permite que tome el padding y el ancho definido */
+    transition: background-color 0.3s; /* Efecto suave al pasar el ratón */
+}
+
+.reading-button:hover {
+    background-color: #5a754b; /* Color un poco más oscuro al pasar el ratón */
+}
+
+.papelrasgadofooter{
+    z-index: 1000;
+    position: relative;
+    margin-bottom: -12px;
+    overflow: hidden;
+}
+
+/* === Footer === */
+.custom-footer {
+    background-color: var(--color-deep-brown);
+    border-color: var(--color-green) !important;
+    padding: 30px 0 40px 0;
+}
+
+.custom-footer a {
+    color: var(--color-cream) !important;
+    transition: color 0.3s;
+}
+
+.custom-footer a:hover {
+    color: var(--color-green) !important;
+}
+
+.modal-content.custom-bg {
+    background-color: var(--color-deep-brown);
+    color: var(--color-cream);
+}

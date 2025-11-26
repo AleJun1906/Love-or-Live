@@ -1,0 +1,270 @@
+/* Paleta y Fuentes */
+:root {
+    --color-dark-brown: #4e352c;
+    --color-deep-brown: #3b2820;
+    --color-cream: #ffe8d6;
+    --color-green: #41590d;
+    --color-dark-green: #6b705c ;
+    --color-light-green: #a5a58d 
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    color: var(--color-cream);
+    background-color:#ffead9;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+}
+
+/* === Custom Navbar === */
+.custom-navbar {
+    background-color:#42210b;
+    z-index: 1000; 
+    position: sticky; 
+    top: 0;
+}
+
+.custom-navbar .nav-link,
+.custom-navbar .navbar-brand {
+    color: var(--color-cream) !important;
+    transition: color 0.3s;
+}
+
+.custom-navbar .nav-link:hover,
+.custom-navbar .dropdown-item:hover {
+    color: var(--color-green) !important;
+}
+
+.custom-navbar .navbar-toggler {
+    border-color: var(--color-cream);
+}
+
+.custom-navbar .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28224, 215, 208, 1%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+/* === General Section Titles === */
+.title-green {
+    font-size: 2.5rem;
+    color: var(--color-green);
+    padding-left: 15px;
+    font-weight: 700;
+    border-left: 20px solid var(--color-green);
+}
+
+.papelrasgado{
+    z-index: 1000;
+    position: relative;
+    margin-top: -10px;
+    flex-grow: 1 1;
+}
+/* === Sinopsis Section === */
+/* Modificación de la clase .quote-box */
+.sinopsis-section{
+    background-color: var(--color-cream);
+}
+.quote-box {    
+    background-color: var(--color-dark-green); /* Fondo semi-transparente similar al header */
+    /* Aumentar el padding interno para que parezca más grande */
+    padding: 30px !important; /* Usamos !important para sobrescribir 'p-3' de Bootstrap si es necesario */
+    margin-top: 50px !important; /* Aumentar el margen superior para bajarlo del párrafo */
+    
+    /* Para centrarlo visualmente, vamos a limitar el ancho del cuadro 
+       a una porción del contenedor de la columna, y luego centrarlo: */
+    max-width: 90%; /* Limita el ancho al 90% de su columna */
+    margin-left: auto; /* Centrado con auto */
+    margin-right: auto; /* Centrado con auto */
+    
+    /* El borde redondeado hace que la caja se vea más moderna y suave */
+    border-radius: 20px; 
+}
+
+/* Modificar el texto dentro del quote box para mejorar la lectura */
+.quote-box p {
+    font-size: 1.1rem; /* Aumentar ligeramente el tamaño de la fuente */
+    line-height: 1.5;
+}
+
+.image-box {
+    filter: brightness(0.9);
+}
+
+.image-box img {
+    /* Mantiene la imagen dentro del contenedor sin estirarla */
+    object-fit: cover; 
+}
+
+.page-link-button {
+            
+            background-color: #421616; /* Marrón oscuro para el fondo */
+            color: white; /* Texto blanco */
+            padding: 15px 40px;
+            border-radius: 50px; /* Borde muy redondeado (píldora) */
+            text-decoration: none; /* Elimina el subrayado por defecto del enlace */
+            font-size: 1.2rem;
+            font-weight: bold;
+            text-align: center;
+            transition: background-color 0.3s, transform 0.1s;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Sombra para darle profundidad */
+        }
+
+        .page-link-button:hover {
+            background-color: #c1a292; /* Tono ligeramente más claro al pasar el ratón */
+            transform: translateY(-2px); /* Pequeño efecto de levantamiento */
+            color: white; /* Asegura que el texto permanezca blanco */
+        }
+
+        .button-wrapper {
+            text-align: center;
+            margin: 
+            60px auto;
+        }
+
+.title-overlay {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    /* Ajuste de posición para replicar el ángulo */
+    transform: translate(10px, -15px); 
+    width: auto;
+    white-space: nowrap;
+}
+
+@media (min-width: 992px) {
+    .title-overlay {
+        font-size: 2.5rem;
+        transform: translate(20px, -20px);
+    }
+}
+
+.fs-5 {
+    color: #000000;
+}
+
+.papelrasgado1{
+    background-repeat: repeat-x;
+    z-index: 1070;
+    position: relative;
+    margin-bottom: -10px;
+    flex-grow: 1 1;
+    overflow: hidden;
+}
+
+/* === Trailer Section === */
+.section-title {
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    
+    /* Propiedades para el centrado de las líneas */
+    display: flex; /* Permite usar Flexbox para alinear el texto y las líneas */
+    align-items: center; /* Centra verticalmente el texto con respecto a las líneas */
+    text-align: center; /* Asegura que el texto en sí esté centrado si hay saltos de línea */
+    justify-content: center; /* Centra el contenido (texto + líneas) horizontalmente */
+    
+    position: relative; /* Necesario para posicionar los pseudo-elementos */
+    margin-bottom: 50px; /* Mantener el margen inferior */
+    padding: 0 20px; /* Añadir un padding para que las líneas no toquen el texto */
+    font-size: 3rem; /* Tamaño de fuente original */
+}
+
+/* Pseudo-elemento para la línea izquierda */
+.section-title::before {
+    content: ''; /* Obligatorio para pseudo-elementos */
+    flex-grow: 1; /* Permite que la línea ocupe todo el espacio disponible a la izquierda */
+    height: 20px; /* Grosor de la línea */
+    background-color: #391515; /* Color de la línea */
+    margin-right: 20px; /* Espacio entre la línea y el texto */
+}
+
+/* Pseudo-elemento para la línea derecha */
+.section-title::after {
+    content: ''; /* Obligatorio para pseudo-elementos */
+    flex-grow: 1; /* Permite que la línea ocupe todo el espacio disponible a la derecha */
+    height: 20px; /* Grosor de la línea */
+    background-color: #391515; /* Color de la línea */
+    margin-left: 20px; /* Espacio entre la línea y el texto */
+}
+.trailer-section {
+    background: var(--color-light-green);
+    position: relative;
+}
+
+.section-title {
+    color: #391515 ;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+}
+
+.papelrasgado2{
+    position: relative;
+    z-index: 1070;
+    margin-top: -75px;
+    margin-bottom: -135px;;
+    flex-grow: 1 1;
+    overflow: hidden;
+    background-color: transparent !important;
+}
+
+.traileryautor{
+    background-color: var(--color-light-green);
+}
+
+/* === Autor Section === */
+.autor-section {
+    background-image: url(../img/fondo\ autor.png); 
+    background-size: cover;
+    background-attachment: fixed;
+    z-index: 1;
+    height: 700px;
+}
+
+.autor-content {
+    background-color: rgba(40, 28, 24, 0.85);
+    border-radius: 5px;
+    margin-top: 80px;
+}
+
+.autor-content p {
+    color: #f0ebe5;
+}
+
+.papelrasgado3{
+    background-repeat: repeat-x;
+    z-index: 1070;
+    position: relative;
+    margin-bottom: -10px;
+    flex-grow: 1 1;
+    overflow: hidden;
+}
+
+/* === Footer === */
+.papelrasgadofooter{
+    z-index: 1000;
+    position: relative;
+    margin-bottom: -20px;
+    margin-top: -80px;
+    overflow: hidden;
+    background: transparent;
+}
+
+.custom-footer {
+    background-color: var(--color-deep-brown);
+    border-color: var(--color-green) !important;
+    padding: 30px 0 40px 0;
+    margin-top: -25px;
+}
+
+.custom-footer a {
+    color: var(--color-cream) !important;
+    transition: color 0.3s;
+}
+
+.custom-footer a:hover {
+    color: var(--color-green) !important;
+}
+
+.modal-content.custom-bg {
+    background-color: var(--color-deep-brown);
+    color: var(--color-cream);
+}

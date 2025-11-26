@@ -1,0 +1,157 @@
+/* Paleta y Fuentes */
+:root {
+    --color-dark-brown: #4e352c;
+    --color-deep-brown: #3b2820;
+    --color-cream: #ffe8d6;
+    --color-green: #41590d;
+    --color-dark-green: #6b705c ;
+    --color-light-green: #a5a58d 
+}
+
+body {
+    color: var(--color-cream);
+    background-color:#ffead9;
+    font-family: 'Roboto', sans-serif;
+    color: #333;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+}
+
+/* === Custom Navbar === */
+.custom-navbar {
+    background-color:#42210b;
+    z-index: 1000; 
+    position: sticky; 
+    top: 0;
+}
+
+.custom-navbar .nav-link,
+.custom-navbar .navbar-brand {
+    color: var(--color-cream) !important;
+    transition: color 0.3s;
+}
+
+.custom-navbar .nav-link:hover,
+.custom-navbar .dropdown-item:hover {
+    color: var(--color-green) !important;
+}
+
+.custom-navbar .navbar-toggler {
+    border-color: var(--color-cream);
+}
+
+.custom-navbar .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28224, 215, 208, 1%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+.papelrasgado{
+    z-index: 1000;
+    position: relative;
+    margin-top: -10px;
+    flex-grow: 1 1;
+    overflow: hidden;
+}
+
+/* === Cuerpo === */
+
+.title-green {
+    font-size: 2.5rem;
+    color: var(--color-green);
+    padding-left: 15px;
+    font-weight: 700;
+    border-left: 20px solid var(--color-green);
+}
+
+h4, h2, p{
+    color: black;
+}
+
+.content-section {
+            padding-top: 50px;
+            padding-bottom: 50px;
+        }
+
+        .title-with-line {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+        
+        .title-with-line h2 {
+            font-size: 1.8rem;
+            font-weight: bold;
+            margin-left: 10px; /* Espacio entre la línea y el texto */
+        }
+
+        .green-line {
+            width: 40px; /* Longitud de la línea verde */
+            height: 4px;
+            background-color: #6c8a5a; /* Color verde/oliva */
+            margin-right: 10px;
+        }
+
+
+
+
+
+
+.container-ejemplo {
+    padding: 20px;
+    text-align: center;
+}
+
+.page-link-button {
+            
+            background-color: #421616; /* Marrón oscuro para el fondo */
+            color: white; /* Texto blanco */
+            padding: 15px 40px;
+            border-radius: 50px; /* Borde muy redondeado (píldora) */
+            text-decoration: none; /* Elimina el subrayado por defecto del enlace */
+            font-size: 1.2rem;
+            font-weight: bold;
+            text-align: center;
+            transition: background-color 0.3s, transform 0.1s;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Sombra para darle profundidad */
+        }
+
+        .page-link-button:hover {
+            background-color: #c1a292; /* Tono ligeramente más claro al pasar el ratón */
+            transform: translateY(-2px); /* Pequeño efecto de levantamiento */
+            color: white; /* Asegura que el texto permanezca blanco */
+        }
+
+        .button-wrapper {
+            text-align: center;
+            margin: 
+            60px auto;
+        }
+
+/* === Footer === */
+
+.papelrasgadofooter{
+    z-index: 1000;
+    position: relative;
+    margin-bottom: -12px;
+    overflow: hidden;
+}
+.custom-footer {
+    background-color: var(--color-deep-brown);
+    border-color: var(--color-green) !important;
+    padding: 30px 0 40px 0;
+}
+
+.custom-footer a {
+    color: var(--color-cream) !important;
+    transition: color 0.3s;
+}
+
+.custom-footer a:hover {
+    color: var(--color-green) !important;
+}
+
+.modal-content.custom-bg {
+    background-color: var(--color-deep-brown);
+    color: var(--color-cream);
+}
